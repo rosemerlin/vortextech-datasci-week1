@@ -1,0 +1,201 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount (USD),Location,Size,Color,Season
+1,55,Male,Blouse,Clothing,53,Kentucky,L,Gray,Winter
+2,19,Male,Sweater,Clothing,64,Maine,L,Maroon,Winter
+3,50,Male,Jeans,Clothing,73,Massachusetts,S,Maroon,Spring
+4,21,Male,Sandals,,90,Rhode Island,M,Maroon,Spring
+5,45,Male,Blouse,Clothing,49,Oregon,M,Turquoise,Spring
+6,46,Male,Sneakers,Footwear,20,Wyoming,M,White,Summer
+7,63,Male,Shirt,Clothing,85,Montana,M,Gray,Fall
+8,27,Male,Shorts,Clothing,34,Louisiana,L,Charcoal,Winter
+9,26,Male,Coat,Outerwear,97,West Virginia,L,Silver,Summer
+10,57,Male,Handbag,Accessories,31,Missouri,M,Pink,Spring
+11,53,Male,Shoes,Footwear,31,Arkansas,L,Purple,Fall
+12,30,Male,Shorts,Clothing,68,Hawaii,S,Olive,Winter
+13,61,Male,Coat,Outerwear,72,Delaware,M,Gold,Winter
+14,65,Male,Dress,Clothing,51,New Hampshire,M,Violet,Spring
+15,64,Male,Coat,Outerwear,53,New York,L,Teal,Winter
+16,64,Male,Skirt,Clothing,81,Rhode Island,M,Teal,Winter
+17,25,Male,Sunglasses,Accessories,36,Alabama,S,Gray,Spring
+18,53,Male,Dress,Clothing,38,Mississippi,XL,Lavender,Winter
+19,52,Male,Sweater,Clothing,48,Montana,S,Black,Summer
+20,66,Male,Pants,Clothing,90,Rhode Island,M,Green,Summer
+21,21,Male,Pants,Clothing,51,Louisiana,M,Black,Winter
+22,31,Male,Pants,Clothing,62,North Carolina,M,Charcoal,Winter
+23,56,Male,Pants,Clothing,37,California,M,Peach,Summer
+24,31,Male,Pants,Clothing,88,Oklahoma,XL,White,Winter
+25,18,Male,Jacket,Outerwear,22,Florida,M,Green,Fall
+26,18,Male,Hoodie,Clothing,25,Texas,M,Silver,Summer
+27,38,Male,Jewelry,Accessories,20,Nevada,M,Red,Spring
+28,56,Male,Shorts,Clothing,56,Kentucky,L,Cyan,Summer
+7,63,Male,Shirt,Clothing,85,Montana,M,Gray,Fall
+30,31,Male,Dress,Clothing,48,Wyoming,S,Black,Fall
+31,57,Male,Jewelry,Accessories,31,North Carolina,L,Black,Winter
+32,33,Male,Dress,Clothing,79,West Virginia,L,Brown,Winter
+33,36,Male,Jacket,Outerwear,67,Kansas,M,Silver,Summer
+34,54,Male,Pants,Clothing,38,Colorado,L,Green,Summer
+35,36,Male,T-shirt,Clothing,91,North Dakota,L,Violet,Spring
+36,54,Male,Blouse,Clothing,33,Massachusetts,M,Cyan,Summer
+37,35,Male,T-shirt,Clothing,69,Illinois,M,Maroon,Winter
+38,35,Male,Jeans,Clothing,45,Indiana,S,Cyan,Summer
+39,29,Male,Dress,Clothing,37,Florida,M,Red,Winter
+40,70,Male,Pants,Clothing,60,Arizona,S,Turquoise,Summer
+41,69,Male,Handbag,Accessories,76,Louisiana,L,Beige,Winter
+42,,Male,Scarf,Accessories,39,Alaska,M,Orange,Spring
+43,20,Male,Coat,,100,Tennessee,M,Beige,Spring
+44,25,Male,Scarf,Accessories,69,Ohio,L,Lavender,Fall
+45,39,Male,Hat,Accessories,53,Kentucky,S,Silver,Summer
+46,50,Male,Socks,Clothing,21,Tennessee,XL,Indigo,Fall
+47,57,Male,Shirt,Clothing,43,California,L,White,Summer
+48,55,Male,Jewelry,Accessories,54,Montana,M,Charcoal,Winter
+49,42,Male,Shirt,Clothing,55,Nevada,M,Orange,Summer
+50,68,Male,Hoodie,Clothing,30,New Jersey,S,Indigo,Spring
+51,49,Male,Blouse,Clothing,28,Maryland,M,Red,Spring
+52,59,Male,Skirt,Clothing,59,Vermont,XL,Gray,Winter
+53,42,Male,T-shirt,Clothing,20,Alaska,M,Green,Summer
+54,29,Male,Skirt,Clothing,24,Mississippi,S,Peach,Winter
+55,47,Male,Coat,Outerwear,94,New Mexico,M,Brown,Summer
+56,40,Male,Jacket,Outerwear,28,South Carolina,M,Lavender,Winter
+57,41,Male,Backpack,Accessories,73,Mississippi,XL,Brown,Summer
+58,21,Male,Coat,Outerwear,64,West Virginia,M,White,Summer
+59,69,Male,Hoodie,Clothing,54,Missouri,M,Charcoal,Summer
+60,63,Male,Belt,Accessories,79,Louisiana,L,Yellow,Spring
+61,50,Male,Sweater,Clothing,37,Idaho,L,Brown,Summer
+62,55,Male,Scarf,Accessories,68,Texas,M,Orange,Winter
+63,30,Male,Sneakers,Footwear,21,Mississippi,S,Magenta,Spring
+64,33,Male,Sunglasses,Accessories,79,Arizona,L,Lavender,Winter
+65,65,Male,Boots,Footwear,83,Alabama,S,Green,Fall
+66,65,Male,Backpack,Accessories,36,New Jersey,M,Purple,Spring
+67,31,Male,Blouse,Clothing,94,Pennsylvania,S,Magenta,Winter
+68,45,Male,Coat,Outerwear,33,Connecticut,L,Gray,Winter
+69,57,Male,Handbag,Accessories,46,Utah,L,Silver,Summer
+70,48,Male,Belt,Accessories,70,Tennessee,S,Cyan,Summer
+71,22,Male,Belt,Accessories,29,Alabama,M,Magenta,Fall
+72,36,Male,Dress,Clothing,48,Virginia,L,Gold,Summer
+73,18,Male,Dress,Clothing,26,Georgia,M,Olive,Winter
+74,48,Male,Pants,Clothing,85,Hawaii,M,Teal,Spring
+75,49,Male,Gloves,Accessories,58,Indiana,L,Violet,Spring
+76,64,Male,Scarf,Accessories,85,Utah,M,Blue,Summer
+77,50,Male,Hat,Accessories,43,Delaware,S,Teal,Summer
+78,22,Male,Dress,Clothing,53,Delaware,L,Gold,Summer
+79,50,Male,Skirt,Clothing,91,Nebraska,M,Maroon,Spring
+80,38,Male,Jacket,Outerwear,96,Iowa,M,Olive,Winter
+81,19,Male,Sandals,Footwear,72,New York,XL,Blue,Summer
+82,67,Male,Shoes,Footwear,96,Virginia,L,Maroon,Summer
+83,19,Male,Pants,Clothing,28,Georgia,S,Olive,Spring
+84,36,Male,Dress,Clothing,40,Texas,M,Turquoise,Summer
+85,52,Male,Coat,Outerwear,32,Arizona,S,Peach,Spring
+86,53,Male,Sunglasses,Accessories,95,New Mexico,M,Charcoal,Winter
+87,24,Male,Hoodie,Clothing,41,Nevada,L,Pink,Spring
+88,52,Male,Shoes,Footwear,53,Ohio,M,Green,Fall
+89,33,Male,T-shirt,Clothing,47,Wyoming,M,Orange,Fall
+90,47,Male,Jacket,Outerwear,83,California,XL,Pink,Fall
+91,25,Male,Hat,Accessories,48,South Carolina,L,Violet,Summer
+92,44,Male,Scarf,Accessories,99,South Carolina,S,Green,Winter
+93,61,Male,Jacket,Outerwear,87,Texas,M,Olive,Winter
+94,37,Male,Sweater,Clothing,62,Florida,M,Purple,Fall
+95,58,Male,Skirt,Clothing,76,Nevada,S,Silver,Spring
+96,37,Male,Sneakers,Footwear,100,Missouri,L,Pink,Fall
+97,32,Male,Gloves,Accessories,73,Delaware,S,Gold,Spring
+98,21,Male,Shoes,Footwear,92,Virginia,M,Teal,Winter
+99,20,Male,Jeans,Clothing,67,New York,XL,Teal,Spring
+100,26,Male,Hoodie,Clothing,40,Missouri,XL,Indigo,Summer
+101,62,Male,Sunglasses,Accessories,98,South Dakota,M,Maroon,Fall
+102,27,Male,Coat,Outerwear,85,North Dakota,XL,White,Spring
+103,51,Male,Socks,Clothing,67,Oklahoma,L,Violet,Winter
+104,54,Male,Boots,Footwear,89,West Virginia,L,Red,Winter
+105,55,Male,Sunglasses,Accessories,24,New Hampshire,L,Pink,Spring
+106,69,Male,Backpack,Accessories,96,New York,M,Charcoal,Fall
+107,64,Male,Jacket,Outerwear,35,Minnesota,L,White,Summer
+108,28,Male,Sneakers,Footwear,67,Maryland,L,Olive,Winter
+109,70,Male,Socks,Clothing,79,Montana,L,Purple,Spring
+110,58,Male,T-shirt,Clothing,85,Alabama,M,Violet,Spring
+111,56,Male,Backpack,Accessories,26,New York,M,Black,Summer
+112,26,Male,Belt,Accessories,75,Massachusetts,L,Purple,Summer
+113,37,Male,Gloves,Accessories,65,Florida,M,Red,Spring
+114,44,Male,Hat,Accessories,54,New Jersey,L,Maroon,Winter
+115,70,Male,Coat,Outerwear,95,Massachusetts,S,Blue,Summer
+116,53,Male,Skirt,Clothing,94,Wyoming,M,Gray,Spring
+117,55,Male,Shoes,Footwear,86,Virginia,S,Blue,Spring
+118,50,Male,Sandals,Footwear,32,South Dakota,L,Yellow,Summer
+119,50,Male,Sweater,Clothing,45,Kentucky,L,Orange,Fall
+120,38,Male,Coat,Outerwear,76,Wyoming,M,Orange,Fall
+121,64,Male,Hat,Accessories,84,West Virginia,L,Red,Summer
+122,19,Male,Shorts,Clothing,72,Virginia,M,Olive,Winter
+123,40,Male,Backpack,Accessories,40,Washington,L,Brown,Spring
+124,57,Male,Sweater,Clothing,89,Louisiana,L,Brown,Fall
+125,44,Male,Sweater,Clothing,86,Nevada,M,Gray,Spring
+126,49,Male,Shorts,Clothing,54,California,M,Indigo,Winter
+127,43,Male,Shorts,Clothing,36,Mississippi,L,Pink,Spring
+128,24,Male,Sweater,Clothing,89,Mississippi,M,Gray,Winter
+129,20,Male,Scarf,Accessories,32,California,M,Gold,Spring
+130,24,Male,Dress,Clothing,67,Pennsylvania,XL,Olive,Summer
+131,44,Male,Scarf,Accessories,39,Kentucky,L,Violet,Fall
+132,28,Male,Skirt,Clothing,29,Maine,L,Indigo,Summer
+133,30,Male,Backpack,Accessories,58,New Mexico,M,Orange,Fall
+134,52,Male,Sweater,Clothing,65,Montana,M,Violet,Winter
+135,43,Male,Hat,Accessories,94,Texas,L,Gray,Fall
+136,43,Male,Sandals,Footwear,81,Kansas,M,Purple,Fall
+137,39,Male,Blouse,Clothing,86,South Carolina,M,White,Winter
+138,68,Male,Sneakers,Footwear,43,Colorado,M,Turquoise,Spring
+139,68,Male,Skirt,Clothing,29,Georgia,M,Maroon,Winter
+140,,Male,Coat,Outerwear,95,Florida,M,White,Fall
+141,63,Male,Shirt,Clothing,28,North Carolina,L,Yellow,Fall
+142,56,Male,Gloves,Accessories,46,Virginia,M,Turquoise,Fall
+143,37,Male,Jacket,Outerwear,58,Nebraska,L,Violet,Fall
+144,30,Male,Coat,Outerwear,48,Missouri,M,Beige,Fall
+145,19,Male,Shoes,Footwear,43,New Jersey,M,Silver,Fall
+146,24,Male,Jewelry,Accessories,95,Missouri,M,Teal,Fall
+147,52,Male,Skirt,Clothing,30,Colorado,S,Black,Fall
+148,63,Male,Shoes,Footwear,64,Idaho,M,Purple,Summer
+149,37,Male,Gloves,Accessories,90,Wyoming,M,Gray,Fall
+150,38,Male,Pants,Clothing,76,Delaware,M,White,Summer
+151,35,Male,Boots,Footwear,96,California,L,Cyan,Fall
+152,28,Male,Sunglasses,Accessories,47,North Dakota,L,Turquoise,Fall
+153,30,Male,Shirt,Clothing,85,South Carolina,S,Brown,Summer
+154,69,Male,Hoodie,Clothing,55,North Carolina,M,Maroon,Winter
+155,41,Male,Dress,Clothing,98,Oklahoma,M,Charcoal,Fall
+156,63,Male,Socks,,77,Maine,S,Olive,Spring
+157,35,Male,Shorts,Clothing,26,Missouri,M,Lavender,Fall
+158,36,Male,Hat,Accessories,68,Vermont,S,Yellow,Fall
+159,25,Male,Shirt,Clothing,73,Connecticut,XL,Teal,Fall
+160,58,Male,Gloves,Accessories,27,New Hampshire,M,Charcoal,Fall
+161,,Male,Gloves,Accessories,23,Texas,M,Orange,Summer
+162,65,Male,Backpack,Accessories,49,North Dakota,M,Olive,Fall
+163,54,Male,Sunglasses,Accessories,74,California,M,Turquoise,Summer
+164,54,Male,Skirt,Clothing,67,Virginia,M,Purple,Summer
+165,59,Male,Handbag,Accessories,65,Delaware,S,Purple,Spring
+166,42,Male,Handbag,Accessories,60,Kentucky,S,Yellow,Winter
+167,46,Male,Sneakers,Footwear,31,Delaware,XL,Indigo,Fall
+168,33,Male,Gloves,Accessories,27,Arkansas,M,Green,Fall
+169,34,Male,Shoes,Footwear,80,Louisiana,M,Magenta,Summer
+170,27,Male,Jacket,,30,Nevada,S,Gold,Summer
+171,52,Male,Shirt,Clothing,25,Wyoming,M,Maroon,Fall
+172,29,Male,Shorts,Clothing,35,Virginia,M,Blue,Summer
+173,54,Male,Jewelry,Accessories,67,Nebraska,M,Violet,Summer
+174,25,Male,Hat,Accessories,46,Hawaii,M,Turquoise,Fall
+175,41,Male,Shoes,Footwear,35,Vermont,L,Brown,Winter
+176,53,Male,Coat,Outerwear,86,Oklahoma,L,Violet,Fall
+177,53,Male,Backpack,Accessories,81,New Hampshire,L,Black,Spring
+178,21,Male,Hoodie,Clothing,42,Kansas,L,Magenta,Fall
+179,61,Male,Skirt,Clothing,43,Idaho,L,Lavender,Fall
+180,64,Male,Boots,Footwear,31,Illinois,M,Violet,Fall
+181,51,Male,Sandals,Footwear,81,South Dakota,L,Green,Fall
+182,32,Male,Pants,Clothing,61,Massachusetts,M,Beige,Summer
+183,38,Male,Gloves,Accessories,96,Alabama,XL,Purple,Summer
+184,58,Male,Skirt,Clothing,29,Ohio,XL,Beige,Spring
+185,32,Male,Sneakers,Footwear,33,Hawaii,L,Cyan,Spring
+186,46,Male,T-shirt,Clothing,32,Wisconsin,XL,Silver,Summer
+187,39,Male,Backpack,Accessories,56,Minnesota,S,Lavender,Summer
+188,19,Male,Shoes,Footwear,94,Georgia,S,Purple,Spring
+189,50,Male,Hoodie,Clothing,53,Arkansas,M,Pink,Spring
+190,36,Male,Blouse,Clothing,82,West Virginia,M,Maroon,Fall
+191,,Male,Coat,Outerwear,70,Indiana,XL,Beige,Fall
+192,64,Male,Hat,Accessories,76,Utah,M,Gray,Fall
+193,46,Male,Shoes,Footwear,29,Nebraska,L,Turquoise,Summer
+194,36,Male,Belt,Accessories,100,North Dakota,S,Silver,Fall
+195,51,Male,Backpack,Accessories,94,Missouri,M,Olive,Spring
+196,51,Male,Jacket,Outerwear,25,New York,M,Magenta,Fall
+197,38,Male,Boots,Footwear,88,Washington,M,Lavender,Summer
+198,59,Male,Scarf,Accessories,78,South Carolina,M,Black,Fall
+199,57,Male,Jewelry,Accessories,45,Utah,M,Turquoise,Winter
+200,70,Female,Scarf,Accessories,72,Illinois,S,Turquoise,Spring
